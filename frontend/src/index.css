@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen bg-slate-50 font-sans text-slate-900 antialiased;
+  }
+}
+
+@layer utilities {
+  .animate-progress {
+    transition: width 0.85s cubic-bezier(0.33, 1, 0.68, 1);
+  }
+}
